@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Quiz Game</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="screen start active" id="startScreen">
+        <h1>Quiz Time!</h1>
+        <p>Test your knowledge with these fun questions</p>
+        <button class="btn-start" id="btnStart">Start Quiz</button>
+      </div>
+
+      <div class="screen question-screen  " id="questionScreen">
+        <h2 id="questionTitle"></h2>
+        <div class="info">
+          <div>
+            Question <span id="currentQuestionSpan"></span> of <span id="totalQuestionSpan"></span>
+          </div>
+          <div class="score">
+            Secore : <span id="scoreSpan">0</span>
+          </div>
+        </div>
+
+        <div class="answers-container" id="answersContainer">
+          <!-- In The future we will put Ansers here -->
+
+        </div>
+
+        <div class="prog-holder">
+          <span class="progress" id="progress"></span>
+        </div>
+      </div>
+
+      <div class="screen result-screen " id="resultScreen">
+        <h1>Quiz Results</h1>
+        <div class="result">
+          <p> You Scored <span id="finalResult"> </span> out of <span id="totalResult"> </span>
+          </p>
+          <h3 id="resultMessage"></h3>
+        </div>
+
+        <button class="btn-restart" id="btnRestart">Restart Quiz</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+
+</html>
